@@ -1,0 +1,30 @@
+PROMPT VAULT PRO
+
+Estrutura:
+MinhaBiblioteca/
+  index.html
+  imagens/
+    imagem-01.webp
+    imagem-02.webp
+
+Como abrir:
+1. Extraia o ZIP para uma pasta do computador.
+2. Mantenha a pasta imagens ao lado do index.html.
+3. Dê dois cliques em index.html para abrir no navegador.
+
+A biblioteca já inclui as duas imagens enviadas nesta conversa e dois prompts iniciais editáveis.
+
+Imagens de novos prompts:
+- Copie a imagem para a pasta imagens/.
+- No cadastro, informe um caminho relativo, por exemplo: imagens/retrato01.jpg.
+- A seleção de arquivo serve apenas para pré-visualização temporária. Por segurança, o navegador não permite que a página memorize livremente o caminho local do arquivo selecionado.
+- Não são usados uploads, serviços externos, Base64 ou imagens remotas.
+
+Armazenamento:
+- Textos, categorias, favoritos e caminhos de imagem ficam no localStorage do navegador.
+- As imagens permanecem como arquivos normais na pasta imagens/.
+- Para mover a biblioteca, copie a pasta inteira e importe o backup JSON, se necessário.
+- Faça backups em EXPORTAR regularmente. IMPORTAR adiciona itens novos sem apagar os atuais.
+
+Observação:
+- O acesso a localStorage via file:// pode variar entre navegadores. Se o navegador bloquear ou isolar o armazenamento para arquivos locais, os dados podem não ser compartilhados entre navegadores ou caminhos diferentes. Use sempre o mesmo navegador e mantenha uma cópia do backup JSON.
